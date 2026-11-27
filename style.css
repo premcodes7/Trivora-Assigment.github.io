@@ -340,19 +340,19 @@ header {
 }
 
 .one {
-    background-image: url('/deals/deals-1st.jpg');
+    background-image: url('deals/deals-1st.jpg');
 }
 
 .two {
-    background-image: url('/deals/deals-2nd.jpg');
+    background-image: url('deals/deals-2nd.jpg');
 }
 
 .three {
-    background-image: url('/deals/deals-3rd.jpg');
+    background-image: url('deals/deals-3rd.jpg');
 }
 
 .four {
-    background-image: url('/deals/deals-4th.jpg');
+    background-image: url('deals/deals-4th.jpg');
 }
 
 .deal:hover {
